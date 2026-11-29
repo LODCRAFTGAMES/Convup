@@ -1,10 +1,9 @@
-![ConvUp](02-unir-pdf.png)
 # ConvUp
 
 Browser-only file converter. PDF, images and audio are processed on your own
 device: there is no upload endpoint, no account and no watermark.
 
-**Live site: https://convup.lodcrafttools.workers.dev**
+**Live site: https://convup.xyz**
 
 ## Why
 
@@ -21,22 +20,22 @@ request — open the Network tab and convert a file to check it.
 
 | Tool | What it does |
 |---|---|
-| [Merge PDF](https://convup.lodcrafttools.workers.dev/herramientas/unir-pdf.html) | Join several PDFs, reorder them, export one file |
-| [Split PDF](https://convup.lodcrafttools.workers.dev/herramientas/dividir-pdf.html) | Extract pages or ranges into separate files |
-| [Compress PDF](https://convup.lodcrafttools.workers.dev/herramientas/comprimir-pdf.html) | Reduce size, with a before/after report |
-| [Rotate PDF](https://convup.lodcrafttools.workers.dev/herramientas/rotar-pdf.html) | Turn pages 90°, 180° or 270° |
-| [Add page numbers](https://convup.lodcrafttools.workers.dev/herramientas/numerar-paginas-pdf.html) | Number pages with position, format and start value |
-| [PDF to JPG](https://convup.lodcrafttools.workers.dev/herramientas/pdf-a-jpg.html) | Render pages to images |
-| [JPG to PDF](https://convup.lodcrafttools.workers.dev/herramientas/jpg-a-pdf.html) | Build a PDF from photos |
-| [PDF to Word](https://convup.lodcrafttools.workers.dev/herramientas/pdf-a-word.html) | Editable `.docx` from the text layer |
-| [Word to PDF](https://convup.lodcrafttools.workers.dev/herramientas/word-a-pdf.html) | `.docx` to PDF |
-| [PDF to Excel](https://convup.lodcrafttools.workers.dev/herramientas/pdf-a-excel.html) | Tables to a real `.xlsx` with separated columns |
-| [PDF tables to CSV](https://convup.lodcrafttools.workers.dev/herramientas/tablas-pdf-a-csv.html) | Same extraction, plain text |
-| [OCR PDF](https://convup.lodcrafttools.workers.dev/herramientas/ocr-pdf.html) | Local OCR, adds a selectable text layer |
-| [Remove PDF metadata](https://convup.lodcrafttools.workers.dev/herramientas/eliminar-metadatos-pdf.html) | Strip author, software, XMP and attachments |
-| [Convert audio](https://convup.lodcrafttools.workers.dev/herramientas/convertir-audio.html) | MP3/WAV with a local Web Worker |
+| [Merge PDF](https://convup.xyz/herramientas/unir-pdf.html) | Join several PDFs, reorder them, export one file |
+| [Split PDF](https://convup.xyz/herramientas/dividir-pdf.html) | Extract pages or ranges into separate files |
+| [Compress PDF](https://convup.xyz/herramientas/comprimir-pdf.html) | Reduce size, with a before/after report |
+| [Rotate PDF](https://convup.xyz/herramientas/rotar-pdf.html) | Turn pages 90°, 180° or 270° |
+| [Add page numbers](https://convup.xyz/herramientas/numerar-paginas-pdf.html) | Number pages with position, format and start value |
+| [PDF to JPG](https://convup.xyz/herramientas/pdf-a-jpg.html) | Render pages to images |
+| [JPG to PDF](https://convup.xyz/herramientas/jpg-a-pdf.html) | Build a PDF from photos |
+| [PDF to Word](https://convup.xyz/herramientas/pdf-a-word.html) | Editable `.docx` from the text layer |
+| [Word to PDF](https://convup.xyz/herramientas/word-a-pdf.html) | `.docx` to PDF |
+| [PDF to Excel](https://convup.xyz/herramientas/pdf-a-excel.html) | Tables to a real `.xlsx` with separated columns |
+| [PDF tables to CSV](https://convup.xyz/herramientas/tablas-pdf-a-csv.html) | Same extraction, plain text |
+| [OCR PDF](https://convup.xyz/herramientas/ocr-pdf.html) | Local OCR, adds a selectable text layer |
+| [Remove PDF metadata](https://convup.xyz/herramientas/eliminar-metadatos-pdf.html) | Strip author, software, XMP and attachments |
+| [Convert audio](https://convup.xyz/herramientas/convertir-audio.html) | MP3/WAV with a local Web Worker |
 
-English version: <https://convup.lodcrafttools.workers.dev/en/>
+English version: <https://convup.xyz/en/>
 
 ## Known limits
 
@@ -60,7 +59,7 @@ the UK and Switzerland only after you consent. No pop-ups on the homepage, no
 forced clicks, no "wait 30 seconds to download": the file is generated before
 any ad gate.
 
-Read the full policy: <https://convup.lodcrafttools.workers.dev/privacidad.html>
+Read the full policy: <https://convup.xyz/privacidad.html>
 
 ## License
 
